@@ -1,0 +1,440 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f3ede2;
+    color: #493b32;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.welcome-screen {
+    min-height: 100svh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 22px;
+    overflow: hidden;
+}
+
+.top-label {
+    position: absolute;
+    top: 35px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #9c8975;
+}
+
+.content {
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    animation: fadeUp 1.2s ease;
+}
+
+.small-heading {
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: #9c8975;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(55px, 13vw, 90px);
+    font-weight: 500;
+    letter-spacing: -3px;
+    color: #493b32;
+}
+
+.heart {
+    color: #b47d70;
+    font-size: 35px;
+    vertical-align: top;
+    margin-left: 5px;
+}
+
+.divider {
+    width: 55px;
+    height: 1px;
+    background: #b9a590;
+    margin: 27px auto;
+}
+
+.roast {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(22px, 5vw, 29px);
+    line-height: 1.5;
+    font-style: italic;
+    color: #93695d;
+}
+
+.description {
+    max-width: 300px;
+    margin: 22px auto 32px;
+    color: #8c7c6c;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+button {
+    background: #493b32;
+    color: #f3ede2;
+    border: none;
+    border-radius: 3px;
+    padding: 16px 27px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #8c6255;
+    transform: translateY(-3px);
+}
+
+button span {
+    margin-left: 12px;
+}
+
+.bottom-note {
+    position: absolute;
+    bottom: 32px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #aa9884;
+}
+
+.floating-decoration {
+    position: absolute;
+    color: #bba38c;
+    opacity: 0.6;
+    animation: float 4s ease-in-out infinite;
+}
+
+.decoration-one {
+    top: 20%;
+    left: 12%;
+    font-size: 25px;
+}
+
+.decoration-two {
+    bottom: 22%;
+    right: 12%;
+    font-size: 32px;
+    animation-delay: 1s;
+}
+
+.decoration-three {
+    top: 28%;
+    right: 15%;
+    font-size: 20px;
+    animation-delay: 2s;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-13px);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 480px) {
+    .top-label {
+        top: 28px;
+        font-size: 9px;
+    }
+
+    .bottom-note {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+}
+
+/* EVIDENCE ROOM LAYOUT */
+
+.evidence-container {
+    width: 90%;
+    max-width: 850px;
+    margin: 60px auto;
+    text-align: center;
+}
+
+.evidence-container .eyebrow {
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.evidence-container h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    margin-bottom: 12px;
+}
+
+.evidence-container .subtitle {
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+.photo-frame {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 25px;
+    background: #fffaf0;
+    box-shadow: 0 8px 30px rgba(60, 45, 35, 0.12);
+    border: 1px solid #e5dacb;
+}
+
+#evidence-number {
+    display: block;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+#evidence-photo {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: contain;
+    margin: 0 auto 22px;
+    background: #eee7dc;
+}
+
+#roast-title {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+#roast-caption {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.gallery-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px auto;
+}
+
+.gallery-controls button {
+    padding: 15px 25px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.bottom-note {
+    margin-top: 55px;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+/* PHONE FRIENDLY */
+@media (max-width: 600px) {
+    .evidence-container {
+        margin: 35px auto;
+    }
+
+    .photo-frame {
+        padding: 15px;
+    }
+
+    #evidence-photo {
+        height: 350px;
+    }
+
+    #roast-title {
+        font-size: 24px;
+    }
+
+    #roast-caption {
+        font-size: 16px;
+    }
+
+    .gallery-controls {
+        gap: 8px;
+    }
+
+    .gallery-controls button {
+        padding: 12px 15px;
+        font-size: 13px;
+    }
+}
+
+/* FINAL VERDICT PAGE */
+
+.verdict-container {
+    width: 90%;
+    max-width: 850px;
+    margin: 65px auto;
+    text-align: center;
+}
+
+.verdict-container .eyebrow {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #9a806c;
+    margin-bottom: 20px;
+}
+
+.verdict-container h1 {
+    font-size: clamp(45px, 8vw, 78px);
+    color: #493a32;
+    margin-bottom: 15px;
+}
+
+.verdict-subtitle {
+    font-size: 16px;
+    color: #806f62;
+    margin-bottom: 40px;
+}
+
+.letter-card {
+    background: #fffaf0;
+    border: 1px solid #e5d9c9;
+    padding: 35px 45px;
+    text-align: left;
+    box-shadow: 0 12px 35px rgba(60, 45, 35, 0.12);
+    position: relative;
+}
+
+.letter-top,
+.letter-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #9a806c;
+}
+
+.letter-top {
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e5d9c9;
+}
+
+.letter-content {
+    padding: 35px 0;
+    color: #55463d;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.letter-content p {
+    margin-bottom: 22px;
+}
+
+.letter-greeting {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: #493a32;
+}
+
+.letter-ending {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: #493a32;
+    margin-top: 35px;
+}
+
+.letter-signature {
+    margin-top: 25px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 21px;
+    color: #80634f;
+}
+
+.letter-footer {
+    padding-top: 18px;
+    border-top: 1px solid #e5d9c9;
+}
+
+.ps-note {
+    margin-top: 28px;
+    font-size: 15px;
+    color: #806f62;
+    font-style: italic;
+}
+
+.final-note {
+    margin-top: 55px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #a18b79;
+    line-height: 2;
+}
+
+@media (max-width: 600px) {
+    .verdict-container {
+        margin: 40px auto;
+    }
+
+    .letter-card {
+        padding: 25px 20px;
+    }
+
+    .letter-content {
+        font-size: 15px;
+        line-height: 1.85;
+    }
+
+    .letter-top,
+    .letter-footer {
+        font-size: 9px;
+    }
+
+    .letter-ending {
+        font-size: 23px;
+    }
+}
+
+/* MOBILE EVIDENCE ROOM FIX */
+
+@media (max-width: 600px) {
+    .bottom-note {
+        position: static;
+        display: block;
+        width: 100%;
+        margin: 35px auto 25px;
+        padding: 0 10px;
+        text-align: center;
+        line-height: 1.8;
+        pointer-events: none;
+    }
+
+    .gallery-controls {
+        position: relative;
+        z-index: 5;
+        margin-bottom: 20px;
+    }
+}

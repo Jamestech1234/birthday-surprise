@@ -1,0 +1,1 @@
+// Birthday website navigation is handled in HTML.
